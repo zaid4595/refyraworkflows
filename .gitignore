@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local tooling artifacts
+AGENTS.md
+CLAUDE.md
+dev-server.out.log
+dev-server.err.log
